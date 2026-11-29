@@ -2,7 +2,7 @@
 
 **Notes on Two Public Online Identities from the Dharamshala Area**
 
-From a Western vantage point, where environmental talk is often packaged for visibility and trail work frequently arrives with banners, sponsors and social-media documentation, the public online traces left by BholeKiBhasam and RustlingLittleBear stand out for their lack of performance.
+Where environmental talk is often packaged for visibility and trail work frequently arrives with banners, sponsors and social-media documentation, the public online traces left by BholeKiBhasam and RustlingLittleBear stand out for their lack of performance.
 
 ### OpenStreetMap work
 
